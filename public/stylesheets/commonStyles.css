@@ -1,0 +1,10 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.ppal{
+    min-height: calc(100vh - 216px);
+
+}

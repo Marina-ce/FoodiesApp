@@ -1,0 +1,544 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+a {
+  color: #00b7ff;
+}
+
+/* navbar*/
+.navbar-purple {
+  background-color: #6f42c1;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+  font-weight: 500;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+  margin: 10px;
+}
+
+.navbar-purple:hover {
+  background-color: #5a32a3;
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-purple:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(111, 66, 193, 0.5);
+}
+.navbar-blue-light {
+  background-color: #6ec1e4; /* Azul claro */
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+  font-weight: 500;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+  margin: 10px;
+}
+
+.navbar-blue-light:hover {
+  background-color: #53a9d9; /* Azul un poco más intenso al pasar el mouse */
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-blue-light:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(110, 193, 228, 0.5);
+}
+
+
+@media (max-width: 768px) {
+  .container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar-collapse {
+    flex-basis: 100%;
+  }
+
+  .navbar-nav {
+    flex-direction: row !important;
+    justify-content: space-between;
+    flex: 1 1 100%;
+  }
+
+  .nav-item {
+    flex: 1 1 25%;
+    text-align: center;
+  }
+
+  .navbar-purple {
+    flex: 1 1 25%;
+    margin: 5px;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+
+}
+
+
+
+/*seccion-1 principal*/
+.section-1 {
+  text-align: center;
+  position: relative;
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #7c3aed; 
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+  }
+  img {
+    max-height: 500px; 
+    width: 100%;
+    object-fit: cover; 
+    border-radius: 18px;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Para pantallas pequeñas */
+@media (max-width: 768px) {
+  .section-1 img {
+    max-height: 320px;
+    object-fit: cover;
+  }
+}
+
+/*Seccion 1 principal*/
+
+.section-1-perfil .col.text-center {
+  text-align: left;
+}
+
+.section-1-perfil h2 {
+  h2 {
+    text-align: left;
+    text-justify: inter-word; 
+    color: #1f2937; 
+    line-height: 1.6; 
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+
+  p {
+    text-align: left;
+    text-justify: inter-word;
+    color: #374151;
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+}
+
+/* Responsive tablets */
+@media (max-width: 768px) {
+  .section-1-perfil h2,
+  .section-1-perfil p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}
+
+/* Responsive móviles */
+@media (max-width: 480px) {
+  .section-1-perfil h2,
+  .section-1-perfil p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+}
+
+.section-2 .card {
+  .card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    width: 22rem; 
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .card img {
+    height: 300px; 
+    object-fit: cover;
+    border-bottom: none;
+    width: 100%;
+    aspect-ratio: 4/3; 
+  }
+
+  .card-title {
+    color: #16a34a; 
+    font-weight: bold;
+    margin-top: 0.5rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+    color: #374151;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #7c3aed, #8b5cf6);
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: background 0.3s ease, box-shadow 0.3s ease; 
+  }
+
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #6d28d9, #7c3aed);
+    box-shadow: 0px 6px 12px rgba(124, 58, 237, 0.3);
+ 
+  }
+}
+
+/* Sección 1 perfil */
+.section-1-perfil {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 3rem 1rem;
+  
+  img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid #fff;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #333;
+  }
+
+  .btn {
+    min-width: 120px;
+    margin: 0.5rem;
+    border-radius: 10px;
+  }
+
+  .btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    transition: 0.3s ease-in-out;
+  }
+
+  .btn-primary:hover {
+    background-color: #0b5ed7;
+    transform: scale(1.05);
+  }
+}
+
+/* seccion-2 meals*/
+
+.section-2-perfil {
+  padding: 3rem 1rem;
+  background-color: #f8f9fa;
+
+  .card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  .card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+  }
+  .card-body {
+    padding: 1rem 1.2rem;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+  }
+  .card-text {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  .btn {
+    border-radius: 8px;
+    margin-right: 0.3rem;
+    transition: 0.3s ease-in-out;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 768px) {
+  .section-1-perfil {
+    text-align: center;
+  }
+
+  .section-1-perfil img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .section-1-perfil h2 {
+    font-size: 1rem;
+  }
+}
+
+/*pag de registro*/
+
+.section-register {
+  background-image: url("/images/meals/comida.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+
+  form {
+    background: rgba(40, 37, 37, 0.6);
+    color: rgb(233, 225, 225);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 450px;
+
+   
+    input,
+    textarea {
+      background: #fff;
+      color: #000;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #6f42c1;
+      background: #fff;
+      color: #000;
+    }
+
+    button {
+      border-radius: 40px;
+      transition: 0.3s ease;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+/*login */
+.login-section {
+  background-image: url("/images/meals/fondo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(70, 65, 65, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+
+  form {
+    background: rgba(40, 37, 37, 0.6);
+    color: rgb(233, 225, 225);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 450px;
+
+    input,
+    textarea {
+      background: #fff;
+      color: #000;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #6f42c1;
+      background: #fff;
+      color: #000;
+    }
+
+    button {
+      border-radius: 10px;
+      transition: 0.3s ease;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+/* pagina añadir*/
+.add-meal {
+  background-image: url("/images/meals/allevongole.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+
+  form {
+    background: rgba(40, 37, 37, 0.6);
+    color: rgb(233, 225, 225);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 5rem;
+
+    input,
+    textarea {
+      background: #fff;
+      color: #000;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #6f42c1;
+      background: #fff;
+      color: #000;
+    }
+
+    button {
+      border-radius: 10px;
+      transition: 0.3s ease;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+};
+
+@media (max-width: 576px) {
+  .section-register form,
+  .login-section form,
+  .add-meal form {
+    padding: 1.5rem;
+    width: 90%;
+  }
+}
+/*pagina editar*/
+.edit-meal {
+  background-image: url("/images/meals/allevongole.png"); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.edit-meal form {
+  background: rgba(40, 37, 37, 0.6);
+  color: rgb(233, 225, 225);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 5rem;
+}
+
+.edit-meal input,
+.edit-meal textarea,
+.edit-meal select {
+  background: #fff;
+  color: #000;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.edit-meal input:focus,
+.edit-meal textarea:focus,
+.edit-meal select:focus {
+  outline: 2px solid #6f42c1;
+  background: #fff;
+  color: #000;
+}
+
+.edit-meal button {
+  border-radius: 10px;
+  transition: 0.3s ease;
+  padding: 0.5rem 1rem;
+  margin-right: 0.5rem;
+}
+
+.edit-meal button:hover {
+  transform: scale(1.05);
+}
+
+/* Error message */
+.edit-meal .err-message {
+  color: #ff4e50;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .edit-meal form {
+    padding: 1.5rem;
+    width: 90%;
+  }
+
+  .edit-meal button {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
